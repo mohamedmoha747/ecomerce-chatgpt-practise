@@ -1,0 +1,71 @@
+/* Full Page Center */
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+}
+
+.navbar {
+  position: fixed;
+  width: 100%;
+  top: 0;
+}
+
+/* Login Card */
+.auth-card {
+  width: 350px;
+  padding: 30px;
+  border-radius: 15px;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+
+
+.auth-card h2 {
+  text-align: center;
+  color: white;
+  margin-bottom: 10px;
+}
+
+
+/* Inputs */
+.auth-card input {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+
+  font-size: 15px;
+}
+
+
+/* Button */
+.auth-card button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+
+  background: #00c6ff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.auth-card button:hover {
+  background: #0072ff;
+}
+.auth-container {
+  padding-top: 70px;
+}

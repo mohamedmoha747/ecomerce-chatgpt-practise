@@ -1,0 +1,17 @@
+.hero {
+  text-align: center;
+  margin-top: 120px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  text-shadow: 0 0 20px cyan;
+}
+
+.primary-btn {
+  padding: 15px 30px;
+  border-radius: 10px;
+  background: cyan;
+  border: none;
+  cursor: pointer;
+}

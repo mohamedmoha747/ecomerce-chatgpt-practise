@@ -1,0 +1,27 @@
+.admin {
+  display: flex;
+}
+
+.sidebar {
+  width: 240px;
+  background: #111;
+  height: 100vh;
+  padding: 20px;
+}
+
+.dashboard {
+  padding: 40px;
+  flex: 1;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 30px;
+}
+
+.card {
+  padding: 40px;
+  border-radius: 20px;
+  background: linear-gradient(135deg,#00c6ff,#0072ff);
+}
